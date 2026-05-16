@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-05-16T18:44:25+08:00",
+  "version": 3,
+  "endpoint_name": "jsonplaceholder_todos",
+  "status_code": 200,
+  "headers": {
+    "Access-Control-Allow-Credentials": "true",
+    "Age": "26967",
+    "Alt-Svc": "h3=\":443\"; ma=86400",
+    "Cache-Control": "max-age=43200",
+    "Cf-Cache-Status": "HIT",
+    "Cf-Ray": "9fc9c97a9e811d41-SJC",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Sat, 16 May 2026 10:44:25 GMT",
+    "Etag": "W/\"53-hfEnumeNh6YirfjyjaujcOPPT+s\"",
+    "Expires": "-1",
+    "Nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+    "Pragma": "no-cache",
+    "Report-To": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=m55XgsxyxjiYoc%2FhPZjgKW4zrgEe8brvxmZ1dr8eQhE%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1762422030\"}],\"max_age\":3600}",
+    "Reporting-Endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=m55XgsxyxjiYoc%2FhPZjgKW4zrgEe8brvxmZ1dr8eQhE%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1762422030\"",
+    "Server": "cloudflare",
+    "Vary": "Origin, Accept-Encoding",
+    "Via": "2.0 heroku-router",
+    "X-Content-Type-Options": "nosniff",
+    "X-Powered-By": "Express",
+    "X-Ratelimit-Limit": "1000",
+    "X-Ratelimit-Remaining": "999",
+    "X-Ratelimit-Reset": "1762422085"
+  },
+  "body_hash": "6079a162cf49972bbcf2fb4001f31dd7cc80b2f3fdd626a708093758cddb2bd7",
+  "extracted": {
+    "completed": "false",
+    "title": "delectus aut autem"
+  },
+  "json_paths": {
+    "completed": true,
+    "id": true,
+    "title": true,
+    "userId": true
+  }
+}

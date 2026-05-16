@@ -1,0 +1,31 @@
+{
+  "endpoints": [
+    {
+      "name": "jsonplaceholder_todos",
+      "url": "https://jsonplaceholder.typicode.com/todos/1",
+      "method": "GET",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "extract_rules": {
+        "title": "title",
+        "completed": "completed"
+      },
+      "webhook_url": ""
+    },
+    {
+      "name": "jsonplaceholder_users",
+      "url": "https://jsonplaceholder.typicode.com/users/1",
+      "method": "GET",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "extract_rules": {
+        "name": "name",
+        "email": "email",
+        "city": "address.city"
+      },
+      "webhook_url": ""
+    }
+  ]
+}
